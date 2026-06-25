@@ -1,3 +1,2 @@
-# Hello World
-
-cheers to another conquest.
+# Kon'nichiwa sekai
+#Jesus loves you.
